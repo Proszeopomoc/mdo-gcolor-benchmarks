@@ -1,0 +1,9 @@
+{
+  "graph": "C:\\mdo_gcolor_MASTER\\00_INPUT\\queen10_10.col",
+  "k": 11,
+  "seconds": 1200,
+  "seed": 20260516,
+  "run_id": "MDO_GCOLOR_RAMSEY_GRADE_V03_20260511_094549",
+  "mode": "Ramsey-grade: DSATUR seed, forced conflict pass, tabu, basin memory, Kempe escape, controlled perturbation",
+  "graph_sha256": "e89dda8fe7dba239c1679e5690a58c7216925e64c25f5adb6379cf29e3d01fc6"
+}

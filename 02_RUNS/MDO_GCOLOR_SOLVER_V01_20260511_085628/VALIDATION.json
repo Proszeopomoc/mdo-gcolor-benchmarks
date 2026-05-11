@@ -1,0 +1,13 @@
+{
+  "run_id": "MDO_GCOLOR_SOLVER_V01_20260511_085628",
+  "k": 11,
+  "steps": 9185589,
+  "restarts": 1,
+  "best_conflicts": 2,
+  "valid": false,
+  "conflicts": 2,
+  "max_color": 10,
+  "colors_used": 11,
+  "certificate_sha256": "7a9f2ab7f8c85b08517936d7a27530b01cd58a4060889ee7919b593b731c1b0b",
+  "graph_sha256": "e89dda8fe7dba239c1679e5690a58c7216925e64c25f5adb6379cf29e3d01fc6"
+}

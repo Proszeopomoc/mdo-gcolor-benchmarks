@@ -1,0 +1,30 @@
+﻿MDO SOLVER GRAPH COLORING CHECKPOINT 03
+=======================================
+
+INSTANCE:
+queen10_10.col
+
+K:
+11
+
+V01 RESULT:
+1200 s
+steps = 9185589
+best_conflicts = 2
+
+V02 REPAIR RESULT:
+600 s
+steps = 78729
+start_conflicts = 2
+best_conflicts = 2
+
+INTERPRETATION:
+The queen10_10 k=11 candidate with 2 conflicts is a stable local trap for V01/V02 local repair.
+This mirrors the Ramsey K43 score=2 behavior.
+
+NEXT STEP:
+Use a stronger V03 engine:
+- saturation-based recoloring
+- random restarts from scratch
+- clique/degree pressure
+- Kempe-chain as escape, not only repair

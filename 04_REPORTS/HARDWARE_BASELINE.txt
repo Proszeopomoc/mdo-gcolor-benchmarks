@@ -1,0 +1,30 @@
+﻿HARDWARE BASELINE
+=================
+
+DATE:
+2026-05-11 08:45:37
+
+COMPUTER:
+DESKTOP-688UDEC
+
+CPU:
+Intel(R) Core(TM) i5-9500 CPU @ 3.00GHz
+
+CORES_THREADS:
+6 cores / 6 threads
+
+RAM_GB:
+15.88
+
+OS:
+Microsoft Windows 11 Pro 10.0.26200
+
+PYTHON:
+Python 3.12.10
+
+POWER_MODE:
+Power Scheme GUID: 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c  (Wysoka wydajność)
+
+BASELINE NOTE:
+All MDO Solver benchmark results must be interpreted with this hardware context.
+This is not high-end benchmark hardware unless explicitly stated otherwise.

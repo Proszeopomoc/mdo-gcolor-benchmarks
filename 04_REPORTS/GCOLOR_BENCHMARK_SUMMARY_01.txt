@@ -1,0 +1,29 @@
+﻿MDO SOLVER GRAPH COLORING BENCHMARK SUMMARY 01
+==============================================
+
+HARDWARE:
+Intel i5-9500, 6C/6T, 15.88 GB RAM, Python 3.12.10
+
+HARDWARE_BASELINE_SHA256:
+18aba39ca69c88d96e0991a59f584959969b2c51dd7bc52376f71a0f29df9493
+
+RESULTS:
+1. queen8_8.col
+   k = 9
+   status = VALID_COLORING_FOUND
+   steps = 1,042,896
+   conflicts = 0
+   certificate_sha256 = 0851ba3419fc0a1b42756e51442f1e46bd5918c0b4b8782544d27ca308ab7074
+   zip_sha256 = 1a75588a1a98a32b85524a91c67e1c5c30e35020d5631ef47750727612a640d7
+
+2. queen9_9.col
+   k = 10
+   status = VALID_COLORING_FOUND
+   steps = 1,943,885
+   conflicts = 0
+   certificate_sha256 = 0c9bb401c03f7ab7b3b117fdb44f8f3a85e1214053abb86047b336a7df1e07d2
+   zip_sha256 = d89b28b50098dd9ccf2528fe3922043c6b4c471c1a8fec92fadce953b706de62
+
+INTERPRETATION:
+The certificate pipeline works on DIMACS graph coloring instances.
+Current V01 is a baseline local-repair solver, not yet the full Ramsey-grade propagation version.

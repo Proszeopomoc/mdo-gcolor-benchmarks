@@ -1,0 +1,26 @@
+﻿FOLDER STRUCTURE
+================
+
+00_INPUT
+Input DIMACS .col or .txt graph files.
+
+01_SOLVER
+Solver and validator scripts.
+
+02_RUNS
+Raw run outputs.
+
+03_CERTIFICATES
+Validated coloring certificates.
+
+04_REPORTS
+Human-readable summaries.
+
+05_MANIFESTS
+SHA256 manifests.
+
+06_EXPORT
+ZIP packages.
+
+09_ARCHIVE
+Inactive old runs.

@@ -1,0 +1,29 @@
+﻿MDO SOLVER GRAPH COLORING CHECKPOINT 02
+=======================================
+
+HARDWARE:
+Intel i5-9500, 6C/6T, 15.88 GB RAM, Python 3.12.10
+
+INSTANCE:
+queen10_10.col
+
+GRAPH_SHA256:
+e89dda8fe7dba239c1679e5690a58c7216925e64c25f5adb6379cf29e3d01fc6
+
+RESULT A:
+k = 11
+status = NO_VALID_COLORING_IN_TIME
+limit_seconds = 1200
+steps = 9185589
+best_conflicts = 2
+colors_used = 11
+certificate_sha256 = 7a9f2ab7f8c85b08517936d7a27530b01cd58a4060889ee7919b593b731c1b0b
+
+RESULT B:
+k = 12
+status = VALID_COLORING_FOUND
+elapsed_seconds = 4.972
+
+INTERPRETATION:
+queen10_10 k=12 is easy for V01.
+queen10_10 k=11 is a hard threshold case for V01 and is the correct target for V02 propagation/saturation.
